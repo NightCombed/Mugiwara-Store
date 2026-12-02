@@ -20,7 +20,7 @@ Projeto desenvolvido exclusivamente com **HTML5 e CSS3 puro (Zero JavaScript)**,
 
 ```text
 ├── index.html        # Estrutura semântica completa e modais CSS
-├── styles.css        # Design system, variáveis, grid e componentes
+├── style.css         # Folha de estilos única (design system, variáveis, grid e componentes)
 ├── images/           # Capas dos mangás, logos e ilustrações
 │   ├── logo.png
 │   ├── luffy2.png
